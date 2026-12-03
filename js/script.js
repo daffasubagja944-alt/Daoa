@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var NAMES = ['juna','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+  var NAMES = ['januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
   var slugOf = function (i) { return NAMES[i].toLowerCase(); };
   var $ = function (id) { return document.getElementById(id); };
 
