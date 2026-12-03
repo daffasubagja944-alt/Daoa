@@ -16,9 +16,9 @@
 const MEMORY_DATA = {
   januari: [
     // {
-    //   file: '1.jpg',
+    //   file: '1.jpg'
     //   title: 'Hari yang menyenangkan',
-    //   date: '12 Januari 2026',
+    //   date: '12 januari 2026',
     //   story: 'Tulis cerita atau pesan kecil tentang foto ini.'
     // },
   ],
